@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Modular1Task2/Modular1Task2.csproj" />
+  <Project Path="Modular1Task1.csproj" />
+</Solution>
